@@ -99,10 +99,10 @@
 
 <p class="my-2">
 	Captains are encouraged to keep a record of each match and scorecards for each league format are
-	provided below in excel format as well as a completed example.
+	provided below in excel format as well as a pdf.
 </p>
 <div class="mt-6 flex flex-wrap justify-evenly">
-	<a href="/scorecards/example_completed_scorecard.pdf">
+	<a href="/scorecards/scorecard.pdf">
 		<div class="text-center">
 			<i class="fa-solid fa-file-pdf text-8xl text-red-500"></i>
 			<br />
@@ -110,7 +110,7 @@
 		</div>
 	</a>
 
-	<a href="/scorecards/womens_scorecard.xls">
+	<a href="/scorecards/womens_scorecard.xlsx">
 		<div class="text-center">
 			<i class="fa-solid fa-file-excel text-8xl text-green-500"></i>
 
@@ -128,7 +128,7 @@
 		</div>
 	</a>
 
-	<a href="/scorecards/mens_scorecard.xls">
+	<a href="/scorecards/mens_scorecard.xlsx">
 		<div class="text-center">
 			<i class="fa-solid fa-file-excel text-8xl text-green-500"></i>
 
