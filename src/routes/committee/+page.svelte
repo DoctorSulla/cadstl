@@ -18,7 +18,7 @@
 		},
 		{
 			name: 'Kate Goldthorpe',
-			role: 'Secretary',
+			role: 'Joint Secretary',
 			email: 'tenniskgold@gmail.com',
 			mobilePhone: '07598284987'
 		},
@@ -51,14 +51,14 @@
 		},
 		{
 			name: 'Kate Buckeridge',
-			role: 'TBC',
+			role: 'Joint Secretary',
 			email: 'katharinebuckeridge@hotmail.com',
 			mobilePhone: '07855837997'
 		},
 		{
 			name: 'Carmen Dowd',
-			role: 'TBC',
-			email: 'CarmenJLDowd@outlook.com',
+			role: "Veteran's League Rep",
+			email: 'carmenjldowd@outlook.com',
 			mobilePhone: '07879118767'
 		}
 	];
